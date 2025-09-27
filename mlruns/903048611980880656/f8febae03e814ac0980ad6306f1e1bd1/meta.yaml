@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/f8febae03e814ac0980ad6306f1e1bd1/artifacts
+end_time: 1758965487168
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: f8febae03e814ac0980ad6306f1e1bd1
+run_name: glamorous-doe-592
+run_uuid: f8febae03e814ac0980ad6306f1e1bd1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965487068
+status: 3
+tags: []
+user_id: senor

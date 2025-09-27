@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/50dbe77144c84ab7bea0feb63a0454ed/artifacts
+end_time: 1758965489781
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 50dbe77144c84ab7bea0feb63a0454ed
+run_name: trusting-gnat-471
+run_uuid: 50dbe77144c84ab7bea0feb63a0454ed
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965489700
+status: 3
+tags: []
+user_id: senor

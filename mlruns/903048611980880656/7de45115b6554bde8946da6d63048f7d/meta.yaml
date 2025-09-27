@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/7de45115b6554bde8946da6d63048f7d/artifacts
+end_time: 1758965488485
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 7de45115b6554bde8946da6d63048f7d
+run_name: rare-frog-825
+run_uuid: 7de45115b6554bde8946da6d63048f7d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488418
+status: 3
+tags: []
+user_id: senor

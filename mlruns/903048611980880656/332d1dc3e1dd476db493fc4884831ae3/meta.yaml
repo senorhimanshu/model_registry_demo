@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/332d1dc3e1dd476db493fc4884831ae3/artifacts
+end_time: 1758879694341
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 332d1dc3e1dd476db493fc4884831ae3
+run_name: adaptable-crab-121
+run_uuid: 332d1dc3e1dd476db493fc4884831ae3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758879694264
+status: 3
+tags: []
+user_id: senor

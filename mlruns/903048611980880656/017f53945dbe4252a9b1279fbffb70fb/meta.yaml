@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/017f53945dbe4252a9b1279fbffb70fb/artifacts
+end_time: 1758965488725
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 017f53945dbe4252a9b1279fbffb70fb
+run_name: skillful-asp-815
+run_uuid: 017f53945dbe4252a9b1279fbffb70fb
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488662
+status: 3
+tags: []
+user_id: senor

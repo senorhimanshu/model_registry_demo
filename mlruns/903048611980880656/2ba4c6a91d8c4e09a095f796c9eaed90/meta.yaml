@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/2ba4c6a91d8c4e09a095f796c9eaed90/artifacts
+end_time: 1758965486880
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 2ba4c6a91d8c4e09a095f796c9eaed90
+run_name: clean-fly-301
+run_uuid: 2ba4c6a91d8c4e09a095f796c9eaed90
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965486569
+status: 3
+tags: []
+user_id: senor

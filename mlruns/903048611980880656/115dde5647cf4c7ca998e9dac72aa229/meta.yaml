@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/115dde5647cf4c7ca998e9dac72aa229/artifacts
+end_time: 1758879692664
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 115dde5647cf4c7ca998e9dac72aa229
+run_name: traveling-ray-383
+run_uuid: 115dde5647cf4c7ca998e9dac72aa229
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758879692610
+status: 3
+tags: []
+user_id: senor

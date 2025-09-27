@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/f691721240734a89ad7e3b78b4305492/artifacts
+end_time: 1758969736179
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: f691721240734a89ad7e3b78b4305492
+run_name: aged-midge-520
+run_uuid: f691721240734a89ad7e3b78b4305492
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969736090
+status: 3
+tags: []
+user_id: senor

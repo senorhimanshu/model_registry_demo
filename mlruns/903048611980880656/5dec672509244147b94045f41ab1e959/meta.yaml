@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/5dec672509244147b94045f41ab1e959/artifacts
+end_time: 1758965488169
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 5dec672509244147b94045f41ab1e959
+run_name: capricious-shrike-64
+run_uuid: 5dec672509244147b94045f41ab1e959
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488081
+status: 3
+tags: []
+user_id: senor

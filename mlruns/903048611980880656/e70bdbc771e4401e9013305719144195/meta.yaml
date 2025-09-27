@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/e70bdbc771e4401e9013305719144195/artifacts
+end_time: 1758965487282
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: e70bdbc771e4401e9013305719144195
+run_name: victorious-foal-863
+run_uuid: e70bdbc771e4401e9013305719144195
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965487184
+status: 3
+tags: []
+user_id: senor

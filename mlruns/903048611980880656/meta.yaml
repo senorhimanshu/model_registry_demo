@@ -1,0 +1,6 @@
+artifact_location: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656
+creation_time: 1758879685389
+experiment_id: '903048611980880656'
+last_update_time: 1758879685389
+lifecycle_stage: active
+name: diabetes-rf-hp

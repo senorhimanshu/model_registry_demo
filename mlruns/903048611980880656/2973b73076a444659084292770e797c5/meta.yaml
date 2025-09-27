@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/2973b73076a444659084292770e797c5/artifacts
+end_time: 1758969735583
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 2973b73076a444659084292770e797c5
+run_name: orderly-sponge-298
+run_uuid: 2973b73076a444659084292770e797c5
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969735502
+status: 3
+tags: []
+user_id: senor

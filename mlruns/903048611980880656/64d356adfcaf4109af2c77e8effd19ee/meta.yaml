@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/64d356adfcaf4109af2c77e8effd19ee/artifacts
+end_time: 1758965487456
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 64d356adfcaf4109af2c77e8effd19ee
+run_name: redolent-yak-370
+run_uuid: 64d356adfcaf4109af2c77e8effd19ee
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965487388
+status: 3
+tags: []
+user_id: senor

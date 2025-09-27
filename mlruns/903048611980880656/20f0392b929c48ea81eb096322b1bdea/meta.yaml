@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/20f0392b929c48ea81eb096322b1bdea/artifacts
+end_time: 1758969734732
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 20f0392b929c48ea81eb096322b1bdea
+run_name: carefree-calf-961
+run_uuid: 20f0392b929c48ea81eb096322b1bdea
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969734629
+status: 3
+tags: []
+user_id: senor

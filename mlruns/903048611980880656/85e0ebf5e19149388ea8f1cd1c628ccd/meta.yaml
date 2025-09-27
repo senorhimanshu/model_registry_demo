@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/85e0ebf5e19149388ea8f1cd1c628ccd/artifacts
+end_time: 1758965488250
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 85e0ebf5e19149388ea8f1cd1c628ccd
+run_name: dashing-crab-345
+run_uuid: 85e0ebf5e19149388ea8f1cd1c628ccd
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488177
+status: 3
+tags: []
+user_id: senor

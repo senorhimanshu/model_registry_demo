@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/2bc745f764384117817ff76358e839f4/artifacts
+end_time: 1758969734626
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 2bc745f764384117817ff76358e839f4
+run_name: chill-sloth-541
+run_uuid: 2bc745f764384117817ff76358e839f4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969734516
+status: 3
+tags: []
+user_id: senor

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/65888bac8c8f49efaa7939d4fe0d91b2/artifacts
+end_time: 1758965487625
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 65888bac8c8f49efaa7939d4fe0d91b2
+run_name: big-smelt-974
+run_uuid: 65888bac8c8f49efaa7939d4fe0d91b2
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965487557
+status: 3
+tags: []
+user_id: senor

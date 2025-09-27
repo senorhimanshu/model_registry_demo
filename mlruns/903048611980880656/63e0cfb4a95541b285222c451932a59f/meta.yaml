@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/63e0cfb4a95541b285222c451932a59f/artifacts
+end_time: 1758879693363
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 63e0cfb4a95541b285222c451932a59f
+run_name: incongruous-seal-12
+run_uuid: 63e0cfb4a95541b285222c451932a59f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758879693275
+status: 3
+tags: []
+user_id: senor

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/d70e1c2bbae14fa0ab9641086758adb4/artifacts
+end_time: 1758969735050
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: d70e1c2bbae14fa0ab9641086758adb4
+run_name: thoughtful-perch-863
+run_uuid: d70e1c2bbae14fa0ab9641086758adb4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969734970
+status: 3
+tags: []
+user_id: senor

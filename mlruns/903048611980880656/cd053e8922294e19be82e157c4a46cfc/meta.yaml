@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/cd053e8922294e19be82e157c4a46cfc/artifacts
+end_time: 1758879692931
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: cd053e8922294e19be82e157c4a46cfc
+run_name: funny-jay-725
+run_uuid: cd053e8922294e19be82e157c4a46cfc
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758879692853
+status: 3
+tags: []
+user_id: senor

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/47019ed3ac1946239ba428d9003959e4/artifacts
+end_time: 1758965488569
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 47019ed3ac1946239ba428d9003959e4
+run_name: angry-goose-813
+run_uuid: 47019ed3ac1946239ba428d9003959e4
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488490
+status: 3
+tags: []
+user_id: senor

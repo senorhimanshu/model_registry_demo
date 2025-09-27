@@ -1,0 +1,15 @@
+aliases: []
+creation_timestamp: 1758970171056
+current_stage: Production
+description: This is a RandomForest model trained to predict diabetes outcomes based
+  on Pima Indians Diabetes Dataset.
+last_updated_timestamp: 1758981090661
+name: diabetes-rf
+run_id: c2719111408144f4bb8cb0297678c4d6
+run_link: null
+source: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/c2719111408144f4bb8cb0297678c4d6/artifacts/file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/c2719111408144f4bb8cb0297678c4d6/artifacts/random_forest
+status: READY
+status_message: null
+storage_location: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/c2719111408144f4bb8cb0297678c4d6/artifacts/file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/c2719111408144f4bb8cb0297678c4d6/artifacts/random_forest
+user_id: null
+version: 3

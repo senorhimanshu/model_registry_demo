@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/d1b24a1e6a274915914168126339e62b/artifacts
+end_time: 1758969736002
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: d1b24a1e6a274915914168126339e62b
+run_name: aged-mule-624
+run_uuid: d1b24a1e6a274915914168126339e62b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969735910
+status: 3
+tags: []
+user_id: senor

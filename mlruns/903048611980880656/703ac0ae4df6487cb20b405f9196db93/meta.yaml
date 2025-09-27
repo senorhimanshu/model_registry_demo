@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/703ac0ae4df6487cb20b405f9196db93/artifacts
+end_time: 1758965488073
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 703ac0ae4df6487cb20b405f9196db93
+run_name: flawless-slug-577
+run_uuid: 703ac0ae4df6487cb20b405f9196db93
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965487810
+status: 3
+tags: []
+user_id: senor

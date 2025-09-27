@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/4ef275f92f9b4ce1a1e74d8321d9614a/artifacts
+end_time: 1758965488882
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 4ef275f92f9b4ce1a1e74d8321d9614a
+run_name: awesome-colt-0
+run_uuid: 4ef275f92f9b4ce1a1e74d8321d9614a
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488807
+status: 3
+tags: []
+user_id: senor

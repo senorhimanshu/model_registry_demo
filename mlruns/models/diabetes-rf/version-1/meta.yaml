@@ -1,0 +1,15 @@
+aliases:
+- champion
+creation_timestamp: 1758940747734
+current_stage: Archived
+description: This model was created using Grid search.
+last_updated_timestamp: 1758965845384
+name: diabetes-rf
+run_id: 300dcae2117e4068aaaacd29267be1e4
+run_link: ''
+source: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/300dcae2117e4068aaaacd29267be1e4/artifacts/random_forest
+status: READY
+status_message: null
+storage_location: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/300dcae2117e4068aaaacd29267be1e4/artifacts/random_forest
+user_id: null
+version: 1

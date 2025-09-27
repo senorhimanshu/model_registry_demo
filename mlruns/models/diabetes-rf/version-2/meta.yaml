@@ -1,0 +1,14 @@
+aliases: []
+creation_timestamp: 1758965797763
+current_stage: Archived
+description: Updated model for diabetes prediction.
+last_updated_timestamp: 1758981090661
+name: diabetes-rf
+run_id: 36b98bffa05946c18c882d3f95e8bea8
+run_link: ''
+source: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/36b98bffa05946c18c882d3f95e8bea8/artifacts/random_forest
+status: READY
+status_message: null
+storage_location: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/36b98bffa05946c18c882d3f95e8bea8/artifacts/random_forest
+user_id: null
+version: 2

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/b062618dd5184333967e302a77d2aa9f/artifacts
+end_time: 1758965489082
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: b062618dd5184333967e302a77d2aa9f
+run_name: suave-pig-20
+run_uuid: b062618dd5184333967e302a77d2aa9f
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488998
+status: 3
+tags: []
+user_id: senor

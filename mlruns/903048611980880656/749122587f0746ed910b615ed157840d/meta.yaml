@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/749122587f0746ed910b615ed157840d/artifacts
+end_time: 1758969734419
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 749122587f0746ed910b615ed157840d
+run_name: classy-slug-799
+run_uuid: 749122587f0746ed910b615ed157840d
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969734304
+status: 3
+tags: []
+user_id: senor

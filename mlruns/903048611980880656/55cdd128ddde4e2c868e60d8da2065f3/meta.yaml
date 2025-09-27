@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/55cdd128ddde4e2c868e60d8da2065f3/artifacts
+end_time: 1758965488650
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 55cdd128ddde4e2c868e60d8da2065f3
+run_name: adaptable-goat-496
+run_uuid: 55cdd128ddde4e2c868e60d8da2065f3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488581
+status: 3
+tags: []
+user_id: senor

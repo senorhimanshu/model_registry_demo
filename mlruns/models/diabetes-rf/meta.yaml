@@ -1,0 +1,6 @@
+aliases:
+  champion: '1'
+creation_timestamp: 1758940747662
+description: A random forest model trained on the PIMA Indian Dataset.
+last_updated_timestamp: 1758981090661
+name: diabetes-rf

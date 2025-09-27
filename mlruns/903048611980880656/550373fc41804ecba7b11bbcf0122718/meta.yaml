@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/550373fc41804ecba7b11bbcf0122718/artifacts
+end_time: 1758969736464
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: 550373fc41804ecba7b11bbcf0122718
+run_name: delicate-gull-114
+run_uuid: 550373fc41804ecba7b11bbcf0122718
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758969736378
+status: 3
+tags: []
+user_id: senor

@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/cab56c4a35004df39d62e979049703e1/artifacts
+end_time: 1758879693271
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: cab56c4a35004df39d62e979049703e1
+run_name: honorable-mouse-707
+run_uuid: cab56c4a35004df39d62e979049703e1
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758879693212
+status: 3
+tags: []
+user_id: senor

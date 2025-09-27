@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/f86c8ee4b8c04badb2753ad799515132/artifacts
+end_time: 1758965487057
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: f86c8ee4b8c04badb2753ad799515132
+run_name: wistful-ram-3
+run_uuid: f86c8ee4b8c04badb2753ad799515132
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965486971
+status: 3
+tags: []
+user_id: senor

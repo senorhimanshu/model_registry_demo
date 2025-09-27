@@ -1,0 +1,15 @@
+artifact_uri: file:///C:/himanshu/ds/campusx/model_registry_demo/mlruns/903048611980880656/dda7e4b387754c4bbfbd5ff0ca86288b/artifacts
+end_time: 1758965488803
+entry_point_name: ''
+experiment_id: '903048611980880656'
+lifecycle_stage: active
+run_id: dda7e4b387754c4bbfbd5ff0ca86288b
+run_name: resilient-swan-702
+run_uuid: dda7e4b387754c4bbfbd5ff0ca86288b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1758965488730
+status: 3
+tags: []
+user_id: senor
